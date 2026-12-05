@@ -1,23 +1,19 @@
 # Latest lead-producing multi-source report
 
-Run time (UTC): 2026-12-03T20:34:36.173702+00:00
-Leads returned: 10
+Run time (UTC): 2026-12-05T02:30:34.129362+00:00
+Leads returned: 6
 
 ## Apply now — direct ATS verified
 
+- [Senior Market Operations Analyst](https://jobs.lever.co/voltus/4cb361d8-041e-48f1-b732-6db76dc1d6ab/apply) — voltus — 5.7 hours old
+- [Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours)](https://jobs.lever.co/outreach/dbdbe0ec-5aa7-4942-b296-47d91c31a8a7/apply) — outreach — 10.1 hours old
+- [Senior Technical Support Engineer - India (5:30 AM IST to 2:30 PM IST)](https://jobs.lever.co/outreach/3280dd18-b1b6-411f-9edd-41c9093acdeb/apply) — outreach — 10.3 hours old
 
 ## Review today — live discovery leads
 
-- [Samsara: Customer Success Manager - French Speaker](https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-french-speaker) — Samsara — We Work Remotely — 2.0 hours old
-- [Samsara: Customer Success Adoption Specialist](https://weworkremotely.com/remote-jobs/samsara-customer-success-adoption-specialist) — Samsara — We Work Remotely — 2.0 hours old
-- [Salesloft: Customer Success Manager](https://weworkremotely.com/remote-jobs/salesloft-customer-success-manager) — Salesloft — We Work Remotely — 2.0 hours old
-- [Abnormal: L1 Technical Support Engineer (Spanish-Speaking)](https://weworkremotely.com/remote-jobs/abnormal-l1-technical-support-engineer-spanish-speaking) — Abnormal — We Work Remotely — 2.0 hours old
-- [Sonatype: Customer Success Manager](https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager) — Sonatype — We Work Remotely — 4.6 hours old
-- [Dropbox: Customer Success Business Operations Manager](https://weworkremotely.com/remote-jobs/dropbox-customer-success-business-operations-manager) — Dropbox — We Work Remotely — 14.5 hours old
-- [GitLab: Customer Success Manager - East](https://weworkremotely.com/remote-jobs/gitlab-customer-success-manager-east) — GitLab — We Work Remotely — 14.5 hours old
-- [GitLab: Customer Success LATAM](https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam) — GitLab — We Work Remotely — 14.5 hours old
-- [Twilio: Phone Numbers Operations Specialist 2](https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2) — Twilio — We Work Remotely — 14.5 hours old
-- [Samsara: Customer Success Account Manager, Mid-Market - German](https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-mid-market-german) — Samsara — We Work Remotely — 14.5 hours old
+- [Sonatype: Customer Success Manager - German Speaking](https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager-german-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Sonatype — We Work Remotely — 4.5 hours old
+- [Samsara: Digital Customer Success Manager, AI & Automation](https://weworkremotely.com/remote-jobs/samsara-digital-customer-success-manager-ai-automation?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Samsara — We Work Remotely — 20.4 hours old
+- [Samsara: Customer Success Manager, Scale](https://weworkremotely.com/remote-jobs/samsara-customer-success-manager-scale?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Samsara — We Work Remotely — 20.4 hours old
 
 ## Source errors
 
