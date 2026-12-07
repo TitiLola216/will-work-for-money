@@ -1,15 +1,14 @@
 # Latest lead-producing multi-source report
 
-Run time (UTC): 2026-12-06T01:45:13.202732+00:00
-Leads returned: 2
+Run time (UTC): 2026-12-07T01:55:27.113725+00:00
+Leads returned: 0
 
 ## Apply now — direct ATS verified
 
 
 ## Review today — live discovery leads
 
-- [Carrot: IT Support Specialist](https://weworkremotely.com/remote-jobs/carrot-it-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Carrot — We Work Remotely — 19.7 hours old
-- [Ping Identity: Senior Technical Support Engineer](https://weworkremotely.com/remote-jobs/ping-identity-senior-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Ping Identity — We Work Remotely — 19.7 hours old
+No lead was returned by the configured sources in this 24-hour window.
 
 ## Source errors
 
