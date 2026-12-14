@@ -1,15 +1,17 @@
 # Latest lead-producing multi-source report
 
-Run time (UTC): 2026-12-13T08:42:21.972032+00:00
-Leads returned: 2
+Run time (UTC): 2026-12-14T08:59:36.186287+00:00
+Leads returned: 4
 
 ## Apply now — direct ATS verified
 
 
 ## Review today — live discovery leads
 
-- [Disabled Veteran Solutions: Customer Service Agent - Fully Remote](https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Disabled Veteran Solutions — We Work Remotely — 8.0 hours old
-- [Samsara: Enterprise Customer Success Manager](https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Samsara — We Work Remotely — 14.1 hours old
+- [LiveHappy Initiative: Customer Success Professionals — Explore an Independent Role](https://weworkremotely.com/remote-jobs/livehappy-initiative-customer-success-professionals-explore-an-independent-role?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — LiveHappy Initiative — We Work Remotely — 0.3 hours old
+- [Empire Connect Agency: Remote Customer Support Representative – 1099 Independent Contractor](https://weworkremotely.com/remote-jobs/empire-connect-agency-remote-customer-support-representative-1099-independent-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Empire Connect Agency — We Work Remotely — 1.0 hours old
+- [Samsara: Enterprise Customer Success Manager - Public Sector](https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Samsara — We Work Remotely — 14.4 hours old
+- [Samsara: Enterprise Customer Success Manager II](https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Samsara — We Work Remotely — 14.4 hours old
 
 ## Source errors
 
