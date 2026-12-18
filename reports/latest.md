@@ -1,6 +1,6 @@
 # Latest lead-producing multi-source report
 
-Run time (UTC): 2026-12-17T23:40:37.793802+00:00
+Run time (UTC): 2026-12-18T23:44:59.648097+00:00
 Leads returned: 1
 
 ## Apply now — direct ATS verified
@@ -8,7 +8,7 @@ Leads returned: 1
 
 ## Review today — live discovery leads
 
-- [Working Solutions: Intuit TurboTax, Customer Support Representative (US-REMOTE)](https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Working Solutions — We Work Remotely — 23.1 hours old
+- [Pinpoint: Customer Support Specialist](https://weworkremotely.com/remote-jobs/pinpoint-customer-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Pinpoint — We Work Remotely — 9.1 hours old
 
 ## Source errors
 
