@@ -1,14 +1,14 @@
 # Latest lead-producing multi-source report
 
-Run time (UTC): 2026-12-29T03:02:29.670008+00:00
-Leads returned: 1
+Run time (UTC): 2026-12-30T01:22:39.974200+00:00
+Leads returned: 0
 
 ## Apply now — direct ATS verified
 
 
 ## Review today — live discovery leads
 
-- [Stellar: Customer Success Manager](https://weworkremotely.com/remote-jobs/stellar-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) — Stellar — We Work Remotely — 19.0 hours old
+No lead was returned by the configured sources in this 24-hour window.
 
 ## Source errors
 
